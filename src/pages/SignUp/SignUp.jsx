@@ -1,12 +1,18 @@
 import React, { useContext } from "react";
 import { NavLink } from "react-router";
-import { getAuth, createUserWithEmailAndPassword } from "firebase/auth";
+import {
+  getAuth,
+  createUserWithEmailAndPassword,
+  signInWithPopup,
+  GoogleAuthProvider,
+} from "firebase/auth";
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
+import { FcGoogle } from "react-icons/fc";
 
 const SignUp = () => {
-  const { handleSignup } = useContext(valueContext);
-  // console.log(handleSignup);
+  const { handleSignup, setUser, updateUser } = useContext(valueContext);
+  console.log(handleSignup);
   const handleSubmit = (e) => {
     e.preventDefault();
     // console.log(e.target.fullname.value);
@@ -14,17 +20,11 @@ const SignUp = () => {
     const email = e.target.email.value;
     const photo = e.target.photo.value;
     const password = e.target.password.value;
-    // const confirmPassword = e.target.confirmpassword.value;
-    // console.log(fullname, email, password, photo);
 
     if (password.length < 6) {
       alert("password must be grater than 6");
       return;
     }
-
-    // if (password !== confirmPassword) {
-    //   alert("password and confirm password must be same");
-    // }
 
     if (!/[a-z]/.test(password)) {
       alert("password must contain at least one lower case letter");
@@ -36,22 +36,13 @@ const SignUp = () => {
       return;
     }
 
-    if (!/\d/.test(password)) {
-      alert("password must contain at least one number");
-      return;
-    }
-
-    if (!/[@#$]/.test(password)) {
-      alert("password must contain at least one special character");
-      return;
-    }
-
     handleSignup(email, password)
       .then((userCredential) => {
         // Signed up
         const user = userCredential.user;
-
-        // console.log(user);
+        updateUser({ displayName: fullname, photoURL: photo });
+        setUser({ ...user, displayName: fullname, photoURL: photo });
+        console.log(user);
         alert("User sign up successfully");
       })
       .catch((error) => {
@@ -59,23 +50,28 @@ const SignUp = () => {
         const errorMessage = error.message;
       });
   };
+
+  const provider = new GoogleAuthProvider();
+
+  const handleGoogleSignUp = () => {
+    console.log("signIn");
+    signInWithPopup(auth, provider)
+      .then((result) => {
+        const currentUser = result.user;
+        setUser(currentUser);
+        console.log(currentUser);
+      })
+      .catch((error) => {});
+  };
+
   return (
     <div className="flex justify-center min-h-screen items-center">
-      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl">
+      <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl ">
         <h2 className="font-semibold text-2xl text-center py-5">
           Register your account
         </h2>
         <form onSubmit={handleSubmit} className="card-body">
           <fieldset className="fieldset">
-            {/* email */}
-            <label className="label">Email</label>
-            <input
-              type="email"
-              name="email"
-              className="input"
-              placeholder="Email"
-              required
-            />
             {/* name */}
             <label className="label">Name</label>
             <input
@@ -83,6 +79,16 @@ const SignUp = () => {
               name="fullname"
               className="input"
               placeholder="Name"
+              required
+            />
+
+            {/* email */}
+            <label className="label">Email</label>
+            <input
+              type="email"
+              name="email"
+              className="input"
+              placeholder="Email"
               required
             />
 
@@ -97,7 +103,7 @@ const SignUp = () => {
               required
             />
             {/* password */}
-            <label className="label">Password</label>
+            <label className="label ">Password</label>
             <input
               type="password"
               name="password"
@@ -106,7 +112,16 @@ const SignUp = () => {
               required
             />
 
-            <button type="submit" className="btn btn-neutral mt-4">
+            {/* google */}
+            <button
+              onClick={handleGoogleSignUp}
+              className="btn mt-2 w-[320px] mr-5  mx-auto
+             "
+            >
+              <FcGoogle size={24} /> Login with Google
+            </button>
+
+            <button type="submit" className="btn btn-neutral mt-4 mr-5">
               Register
             </button>
             <p className="font-semibold text-center pt-5">

@@ -5,6 +5,8 @@ import About from "../pages/About/About";
 import Blog from "../pages/Blog/Blog";
 import SignIn from "../pages/SignIn/SignIn";
 import SignUp from "../pages/SignUp/SignUp";
+import Profile from "../pages/Profile/Profile";
+import Apps from "../pages/Apps/Apps";
 
 export const router = createBrowserRouter([
   {
@@ -13,23 +15,31 @@ export const router = createBrowserRouter([
     children: [
       {
         path: "/",
-        Component: Home,
+        element: <Home></Home>,
       },
       {
         path: "/about",
-        Component: About,
+        element: <About></About>,
       },
       {
         path: "/blog",
-        Component: Blog,
+        element: <Blog></Blog>,
       },
       {
         path: "/signin",
-        Component: SignIn,
+        element: <SignIn></SignIn>,
       },
       {
         path: "/signup",
-        Component: SignUp,
+        element: <SignUp></SignUp>,
+      },
+      {
+        path: "/profile",
+        element: <Profile></Profile>,
+      },
+      {
+        path: "/apps",
+        element: <Apps></Apps>,
       },
     ],
   },

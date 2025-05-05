@@ -1,11 +1,12 @@
-import { signInWithEmailAndPassword } from "firebase/auth";
-import React, { useContext, useState } from "react";
+import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
+import React, { useContext } from "react";
 import { Link, NavLink } from "react-router";
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
+import { FcGoogle } from "react-icons/fc";
 
 const SignIn = () => {
-  const { handleLogin } = useContext(valueContext);
+  const { handleLogin, setUser, provider } = useContext(valueContext);
   // console.log(contextValue);
 
   const handleSubmit = (e) => {
@@ -18,13 +19,25 @@ const SignIn = () => {
       .then((userCredential) => {
         // Signed in
         const currentUser = userCredential.user;
-        // console.log(currentUser);
+        console.log(currentUser);
       })
       .catch((error) => {
         const errorCode = error.code;
         const errorMessage = error.message;
         console.log(errorCode, errorMessage);
       });
+  };
+  // const provider = new GoogleAuthProvider();
+
+  const handleGoogleSignIn = () => {
+    console.log("signIn");
+    signInWithPopup(auth, provider)
+      .then((result) => {
+        const currentUser = result.user;
+        setUser(currentUser);
+        console.log(currentUser);
+      })
+      .catch((error) => {});
   };
   return (
     <div className="flex justify-center min-h-screen items-center m-3">
@@ -56,9 +69,17 @@ const SignIn = () => {
               <a className="link link-hover">Forgot password?</a>
             </div>
 
+            {/* google */}
+            <button
+              onClick={handleGoogleSignIn}
+              className="btn mt-2 w-[320px] mr-5  mx-auto "
+            >
+              <FcGoogle size={24} /> Login with Google
+            </button>
+
             {/* {error && <p className="text-red-400 text-xs">{error}</p>} */}
 
-            <button type="submit" className="btn btn-neutral mt-4">
+            <button type="submit" className="btn btn-neutral mt-4 mr-5">
               Login
             </button>
             <p className="font-semibold text-center pt-5">

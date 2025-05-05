@@ -3,9 +3,11 @@ import { Outlet } from "react-router";
 import Navbar from "../components/Navbar/Navbar";
 import {
   createUserWithEmailAndPassword,
+  GoogleAuthProvider,
   onAuthStateChanged,
   signInWithEmailAndPassword,
   signOut,
+  updateProfile,
 } from "firebase/auth";
 import { auth } from "../firebase/firebase.config";
 
@@ -33,12 +35,18 @@ const RootLayout = () => {
       });
   };
 
+  const updateUser = (updatedData) => {
+    return updateProfile(auth.currentUser, updatedData);
+  };
+  const provider = new GoogleAuthProvider();
   const contextValues = {
     handleLogin,
     handleSignup,
-
+    setUser,
     user,
     handleLogOut,
+    provider,
+    updateUser,
   };
 
   useEffect(() => {
