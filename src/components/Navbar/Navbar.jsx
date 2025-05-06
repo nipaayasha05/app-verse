@@ -10,7 +10,7 @@ const Navbar = () => {
   const { handleLogOut, user } = useContext(valueContext);
   return (
     <div className="navbar border-b border-gray-300  bg-base-100  text-black ">
-      <div className=" navbar container mx-auto font-semibold">
+      <div className="navbar  container mx-auto font-semibold">
         <div className="navbar-start">
           <div className="dropdown">
             <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">

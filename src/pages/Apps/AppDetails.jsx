@@ -1,0 +1,105 @@
+import React from "react";
+import { FaStar } from "react-icons/fa";
+import { useLoaderData, useParams } from "react-router";
+import { GoDotFill } from "react-icons/go";
+
+const AppDetails = () => {
+  const data = useLoaderData();
+  //   console.log(data);
+  const { id } = useParams();
+  //   console.log(id);
+
+  const singleApp = data.find((app) => app.id == id);
+  console.log(singleApp);
+
+  const {
+    name,
+    developer,
+    thumbnail,
+    banner,
+    downloads,
+    category,
+    rating,
+    description,
+    features,
+    reviews,
+  } = singleApp;
+  return (
+    <div className="container  mx-auto py-10">
+      {" "}
+      <div className="mx-auto space-y-2 w-8/12 ">
+        <img className=" " src={banner} alt="" />
+        <div className="  flex gap-2 flex-col sm:flex-col md:flex-row items-center justify-start">
+          <img className="w-24" src={thumbnail} alt="" />
+          <div className="">
+            <p className="text-xl text-gray-700 font-bold">{name}</p>
+            <div className="flex items-center gap-1 text-orange-400">
+              {Array.from({ length: rating }).map((_, i) => (
+                <FaStar key={i} />
+              ))}
+              <span className="ml-2 text-gray-500 font-semibold">{rating}</span>
+            </div>
+          </div>
+        </div>
+        <p className="text-xl text-gray-600">{description}</p>
+        <p>
+          <span className="text-xl font-bold text-gray-700">Developer :</span>{" "}
+          <span className="text-xl text-gray-600"> {developer}</span>
+        </p>
+        <p>
+          <span className="text-xl font-bold text-gray-700">Downloads :</span>{" "}
+          <span className="text-xl text-gray-600"> {downloads}</span>
+        </p>
+        <p>
+          <span className="text-xl font-bold text-gray-700">Category :</span>{" "}
+          <span className="text-xl text-gray-600"> {category}</span>
+        </p>
+        <div className="text-xl flex">
+          {" "}
+          <span className="text-xl font-bold text-gray-700">Features:</span>
+          <div>
+            {features.map((feature, index) => (
+              <p
+                key={index}
+                className="flex items-center text-xl text-gray-600"
+              >
+                {" "}
+                <GoDotFill />
+                {feature}
+              </p>
+            ))}
+          </div>
+        </div>
+        <div className="flex gap-2">
+          <span className="text-xl font-bold text-gray-700">Reviews:</span>{" "}
+          <div className=" ">
+            <img
+              className=" "
+              src={`https://img.icons8.com/?size=40&id=7Ffvtg1xmgaV&format=png`}
+              alt=""
+            />
+            <div className="  ">
+              {reviews.map((review, index) => (
+                <div
+                  key={index}
+                  className="flex text-xl py-1 text-gray-600 flex-col flex-start"
+                >
+                  {" "}
+                  {review.user}
+                  <div className="flex">
+                    {Array.from({ length: rating }).map((_, i) => (
+                      <FaStar key={i} />
+                    ))}
+                  </div>
+                  {review.comment}
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default AppDetails;

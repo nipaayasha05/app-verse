@@ -1,9 +1,14 @@
 import React from "react";
 import { FaStar } from "react-icons/fa";
+import { useNavigate } from "react-router";
 
 const Productivity = ({ app }) => {
+  const navigate = useNavigate();
   return (
-    <div className="container w-3/12 mx-auto p-2">
+    <div
+      onClick={() => navigate(`/appDetails/${app.id}`)}
+      className="container rounded-xl hover:bg-gray-200 w-3/12 mx-auto p-2"
+    >
       <div className=" ">
         <img
           className="w-[350px] sm:w-[350px] md:w-[200px] border border-gray-200 rounded-4xl p-2 bg-gray-100 "

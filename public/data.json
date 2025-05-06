@@ -9,7 +9,15 @@
       "downloads": 1200000,
       "category": "Productivity",
       "rating": 4,
-      "description": "TaskFlow helps you manage your daily to-dos and track productivity effortlessly."
+      "description": "TaskFlow is a daily task management app that helps you plan your day, organize to-dos, and stay on top of deadlines. It offers cross-device syncing and a simple UI to boost productivity effectively without distractions.",
+      "features": ["Daily to-do list", "Progress tracker", "Cross-device sync"],
+      "reviews": [
+        {
+          "user": "efficient_amy",
+          "rating": 5,
+          "comment": "Helps me stay organized every day!"
+        }
+      ]
     },
     {
       "id": "prod002",
@@ -20,7 +28,15 @@
       "downloads": 850000,
       "category": "Productivity",
       "rating": 4,
-      "description": "FocusMate boosts your concentration with focus sessions and minimal UI."
+      "description": "FocusMate helps users focus better by offering timed sessions, minimal distraction design, and detailed productivity stats. It's ideal for students and professionals who want to maintain deep focus and track their performance over time.",
+      "features": ["Focus timer", "Minimal interface", "Productivity stats"],
+      "reviews": [
+        {
+          "user": "focusfan",
+          "rating": 4,
+          "comment": "Simple and effective for deep work."
+        }
+      ]
     },
     {
       "id": "prod003",
@@ -31,7 +47,15 @@
       "downloads": 1500000,
       "category": "Productivity",
       "rating": 5,
-      "description": "Take, organize, and sync your notes across all your devices with ease."
+      "description": "NoteWizard is your digital notebook for writing and organizing thoughts. Features like rich text editing, tags, and cloud sync make note-taking seamless and accessible on all devices, whether you're brainstorming or journaling ideas.",
+      "features": ["Rich text notes", "Cloud sync", "Tag-based organization"],
+      "reviews": [
+        {
+          "user": "notequeen",
+          "rating": 5,
+          "comment": "My favorite note-taking app so far!"
+        }
+      ]
     },
   
     
@@ -44,7 +68,15 @@
       "downloads": 2000000,
       "category": "Health",
       "rating": 3,
-      "description": "Track your fitness goals, workouts, and progress with FitTrack."
+      "description": "FitTrack tracks your fitness journey by logging workouts, counting steps, and setting achievable goals. Whether you're walking daily or lifting weights, it helps you stay accountable and motivated with clear visual progress.",
+      "features": ["Step counter", "Workout logging", "Goal setting"],
+    "reviews": [
+      {
+        "user": "fitfreak",
+        "rating": 5,
+        "comment": "Great app for fitness motivation."
+      }
+    ]
     },
     {
       "id": "health002",
@@ -55,7 +87,15 @@
       "downloads": 950000,
       "category": "Health",
       "rating": 5,
-      "description": "Meditation, breathing exercises, and sleep sounds in one app."
+      "description": "MindRelax offers guided meditation, deep breathing exercises, and soothing sounds to improve your mental wellness. It’s perfect for reducing stress, sleeping better, or starting your day with a calm mindset.",
+      "features": ["Guided meditations", "Breathing timer", "Relaxing sounds"],
+    "reviews": [
+      {
+        "user": "peaceful_mira",
+        "rating": 4,
+        "comment": "Very calming before bed."
+      }
+    ]
     },
     {
       "id": "health003",
@@ -66,7 +106,15 @@
       "downloads": 600000,
       "category": "Health",
       "rating": 4,
-      "description": "Reminds you to stay hydrated and tracks your daily water intake."
+      "description": "WaterBuddy reminds you to drink water and tracks your hydration throughout the day. With smart reminders and daily intake goals, staying hydrated has never been easier or more convenient.",
+      "features": ["Custom reminders", "Daily tracking", "Hydration stats"],
+    "reviews": [
+      {
+        "user": "hydrated_boy",
+        "rating": 4,
+        "comment": "I drink more water now, thanks to this!"
+      }
+    ]
     },
   
      
@@ -79,7 +127,15 @@
       "downloads": 3500000,
       "category": "Education",
       "rating": 5,
-      "description": "Fun and interactive way to learn programming from scratch."
+      "description": "Programming Hero makes learning programming fun with gamified lessons, real-world projects, and quizzes. Whether you're a beginner or intermediate learner, the app simplifies coding into an enjoyable and practical experience.",
+      "features": ["Interactive lessons", "Real projects", "Quizzes"],
+      "reviews": [
+        {
+          "user": "coder_nadia",
+          "rating": 5,
+          "comment": "Best app for beginners! Super easy and fun."
+        }
+      ]
     },
     {
       "id": "edu002",
@@ -90,7 +146,15 @@
       "downloads": 2200000,
       "category": "Education",
       "rating": 3,
-      "description": "Learn multiple languages with engaging lessons and quizzes."
+      "description": "LinguaLearn is your language companion that helps you learn and practice multiple languages. With daily lessons, voice practice, and vocabulary tools, mastering a new language becomes both effective and enjoyable.",
+      "features": ["Voice practice", "Daily lessons", "Vocabulary builder"],
+    "reviews": [
+      {
+        "user": "polyglot123",
+        "rating": 4,
+        "comment": "Learning Spanish has never been easier!"
+      }
+    ]
     },
     {
       "id": "edu003",
@@ -101,7 +165,15 @@
       "downloads": 1800000,
       "category": "Education",
       "rating": 5,
-      "description": "Master math concepts from basic arithmetic to advanced algebra."
+      "description": "MathUp simplifies learning math with step-by-step explanations, practice problems, and instant feedback. It covers everything from basic arithmetic to advanced algebra, making math fun and easier for students of all ages.",
+      "features": ["Step-by-step solutions", "Practice quizzes", "Progress tracking"],
+    "reviews": [
+      {
+        "user": "mathlover",
+        "rating": 5,
+        "comment": "Excellent for brushing up on algebra!"
+      }
+    ]
     }
   ]
   

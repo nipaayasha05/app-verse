@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { useLoaderData } from "react-router";
+import { useLoaderData, useNavigate } from "react-router";
 import Rating from "./Rating";
 import Education from "./Education";
 import Productivity from "./Productivity";
@@ -24,16 +24,16 @@ const Apps = () => {
     setCategoryP(productivityApps);
     setCategoryH(healthApps);
 
-    console.log(educationApps);
-    console.log(productivityApps);
-    console.log(healthApps);
-    console.log(ratingApps);
+    // console.log(educationApps);
+    // console.log(productivityApps);
+    // console.log(healthApps);
+    // console.log(ratingApps);
   }, [data]);
 
   return (
     <div className="container mx-auto space-y-8 py-10">
-      <h3 className="text-2xl font-bold px-3">Trending Apps</h3>
-      <div className="flex gap-5  ">
+      <h3 className="text-2xl font-bold px-3 ">Trending Apps</h3>
+      <div className="flex gap-5 ">
         {category.map((app) => (
           <Rating app={app} key={app.id}></Rating>
         ))}
