@@ -1,7 +1,66 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
+import { useLoaderData } from "react-router";
+import Rating from "./Rating";
+import Education from "./Education";
+import Productivity from "./Productivity";
+import Health from "./Health";
 
 const Apps = () => {
-  return <div>I am apps</div>;
+  const data = useLoaderData();
+  console.log(data);
+  const [category, setCategory] = useState([]);
+  const [categoryE, setCategoryE] = useState([]);
+  const [categoryH, setCategoryH] = useState([]);
+  const [categoryP, setCategoryP] = useState([]);
+  useEffect(() => {
+    const ratingApps = data.filter((app) => app.rating == 5);
+    const educationApps = data.filter((app) => app.category == "Education");
+    const productivityApps = data.filter(
+      (app) => app.category == "Productivity"
+    );
+    const healthApps = data.filter((app) => app.category == "Health");
+    setCategory(ratingApps);
+    setCategoryE(educationApps);
+    setCategoryP(productivityApps);
+    setCategoryH(healthApps);
+
+    console.log(educationApps);
+    console.log(productivityApps);
+    console.log(healthApps);
+    console.log(ratingApps);
+  }, [data]);
+
+  return (
+    <div className="container mx-auto space-y-8 py-10">
+      <h3 className="text-2xl font-bold px-3">Trending Apps</h3>
+      <div className="flex gap-5  ">
+        {category.map((app) => (
+          <Rating app={app} key={app.id}></Rating>
+        ))}
+      </div>
+
+      <h3 className="text-2xl font-bold px-3">Education</h3>
+      <div className="flex gap-5  ">
+        {categoryE.map((app) => (
+          <Education app={app} key={app.id}></Education>
+        ))}
+      </div>
+
+      <h3 className="text-2xl font-bold px-3">Productivity</h3>
+      <div className="flex gap-5  ">
+        {categoryP.map((app) => (
+          <Productivity app={app} key={app.id}></Productivity>
+        ))}
+      </div>
+
+      <h3 className="text-2xl font-bold px-3">Health</h3>
+      <div className="flex gap-5  ">
+        {categoryH.map((app) => (
+          <Health app={app} key={app.id}></Health>
+        ))}
+      </div>
+    </div>
+  );
 };
 
 export default Apps;

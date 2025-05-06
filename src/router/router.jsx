@@ -40,6 +40,8 @@ export const router = createBrowserRouter([
       {
         path: "/apps",
         element: <Apps></Apps>,
+        loader: () => fetch("/data.json"),
+        hydrateFallbackElement: <h3>loading</h3>,
       },
     ],
   },

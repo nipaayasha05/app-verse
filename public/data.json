@@ -1,106 +1,106 @@
 [
-    // === Productivity Apps ===
+     
     {
       "id": "prod001",
       "name": "TaskFlow",
       "developer": "FlowTech Inc.",
-      "thumbnail": "https://i.ibb.co/0V7wBtd/taskflow-thumb.jpg",
-      "banner": "https://i.ibb.co/2dYrLJG/taskflow-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/m328zLG/Tasks-128.png",
+      "banner": "https://i.ibb.co.com/LDxv5GxS/Taskflow-3.png",
       "downloads": 1200000,
       "category": "Productivity",
-      "rating": 4.5,
+      "rating": 4,
       "description": "TaskFlow helps you manage your daily to-dos and track productivity effortlessly."
     },
     {
       "id": "prod002",
-      "name": "FocusMate",
+      "name": "FocusTree",
       "developer": "ZenApps",
-      "thumbnail": "https://i.ibb.co/gSFHzVF/focusmate-thumb.jpg",
-      "banner": "https://i.ibb.co/GnRnmmr/focusmate-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/bRjW0T1p/w3o-BZpq-In4-Ru-AIo-LJFy-Ne-LXWpfb-Ut-Xw-Q5l-ZDv-Iu-OMIZLBr0-OJy-T87-R6b5mu0-I2r-Oni-9-w240-h480-rw.webp",
+      "banner": "https://i.ibb.co.com/TqWp5S9d/Fc-Lzq-w-A0w-Onr-Xp-o-MRh-Eff-NPyeana-RCBJPn2h3ru524-Hacxa-GAj-B8-O5-Nuf-UGMk-QQ-w3840-h2160-rw.webp",
       "downloads": 850000,
       "category": "Productivity",
-      "rating": 4.2,
+      "rating": 4,
       "description": "FocusMate boosts your concentration with focus sessions and minimal UI."
     },
     {
       "id": "prod003",
       "name": "NoteWizard",
       "developer": "SmartSoft Ltd.",
-      "thumbnail": "https://i.ibb.co/tM9HxdH/notewizard-thumb.jpg",
-      "banner": "https://i.ibb.co/BLRFFVk/notewizard-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/5WrDD6tw/images-q-tbn-ANd9-Gc-QL25m-Cq-XXLTWEjaefqfko6-Hp-TXQszptr-XGCg-s.png",
+      "banner": "https://i.ibb.co.com/21fX1gSq/3604307-0-20191400-1731815628-android-floating-note-app.jpg",
       "downloads": 1500000,
       "category": "Productivity",
-      "rating": 4.7,
+      "rating": 5,
       "description": "Take, organize, and sync your notes across all your devices with ease."
     },
   
-    // === Health Apps ===
+    
     {
       "id": "health001",
       "name": "FitTrack",
       "developer": "HealthPlus",
-      "thumbnail": "https://i.ibb.co/qCV1mFc/fittrack-thumb.jpg",
-      "banner": "https://i.ibb.co/X2b7W8S/fittrack-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/ZRdLBsv5/images-q-tbn-ANd9-Gc-TUyswfw4pj-Mw-KIz-Uv-TH08-U6-L6ns-Rlyf-Ob-V-w-s.jpg",
+      "banner": "https://i.ibb.co.com/Xx1BjVgR/healthfitnesstracker-blog-meta.png",
       "downloads": 2000000,
       "category": "Health",
-      "rating": 4.6,
+      "rating": 3,
       "description": "Track your fitness goals, workouts, and progress with FitTrack."
     },
     {
       "id": "health002",
       "name": "MindRelax",
       "developer": "CalmMind Studios",
-      "thumbnail": "https://i.ibb.co/NVRjj4S/mindrelax-thumb.jpg",
-      "banner": "https://i.ibb.co/Ykb72tb/mindrelax-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/gLHv8Qsq/o3-PV3w-WNWr-Il1-J8-HJBtlg-T0d5sb-G2f-Du-Sn-Q1-P02-FNEzh-Mata-Bbl49x-T19x-Ao-Xfh-UL-mb.png",
+      "banner": "https://i.ibb.co.com/23GpJC9K/gov-va-mobilehealth-ncptsd-mindfulnesscoach-header.png",
       "downloads": 950000,
       "category": "Health",
-      "rating": 4.3,
+      "rating": 5,
       "description": "Meditation, breathing exercises, and sleep sounds in one app."
     },
     {
       "id": "health003",
       "name": "WaterBuddy",
       "developer": "HydroApps",
-      "thumbnail": "https://i.ibb.co/W0VHTj0/waterbuddy-thumb.jpg",
-      "banner": "https://i.ibb.co/N96vsK4/waterbuddy-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/3mMCcbMd/XJ41d9-Dzw-BATJUZVYl-gc-FV7cs-Jvfi-BNj-USDWofpz-PUc-MY5-RLUzwev4-K1-YSWTKj-SU.png",
+      "banner": "https://i.ibb.co.com/dwQ93gNM/original-0e877ad8a98f2a6f1f651283418c5552.jpg",
       "downloads": 600000,
       "category": "Health",
-      "rating": 4.1,
+      "rating": 4,
       "description": "Reminds you to stay hydrated and tracks your daily water intake."
     },
   
-    // === Education Apps ===
+     
     {
       "id": "edu001",
       "name": "Programming Hero",
       "developer": "Programming Hero Ltd.",
-      "thumbnail": "https://i.ibb.co/sWbb4Z5/programming-hero-thumb.jpg",
-      "banner": "https://i.ibb.co/vj5rT68/programming-hero-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/wNkvwGyn/images-q-tbn-ANd9-Gc-Tw-CAFHLLy-Gm-T324-Ah81j-MEf3wb-Qtq-YRh-P-ag-s.jpg",
+      "banner": "https://i.ibb.co.com/HpCpmfFd/thumbnail.png",
       "downloads": 3500000,
       "category": "Education",
-      "rating": 4.8,
+      "rating": 5,
       "description": "Fun and interactive way to learn programming from scratch."
     },
     {
       "id": "edu002",
       "name": "LinguaLearn",
       "developer": "LangTech",
-      "thumbnail": "https://i.ibb.co/XyPqbCB/lingualearn-thumb.jpg",
-      "banner": "https://i.ibb.co/w4qpbVg/lingualearn-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/vM3Kpt6/lingua-assess-logo-e-2147483647-v-beta-t-DT9-W-k-H90c-Cegcg-Cr-DSHh-P3d-FPo-Rg-Mb-KKC2-F2kueq-OI.jpg",
+      "banner": "https://i.ibb.co.com/MDDtmGfG/Slide-1.jpg",
       "downloads": 2200000,
       "category": "Education",
-      "rating": 4.4,
+      "rating": 3,
       "description": "Learn multiple languages with engaging lessons and quizzes."
     },
     {
       "id": "edu003",
-      "name": "MathGenius",
+      "name": "MathUp",
       "developer": "SmartEdu",
-      "thumbnail": "https://i.ibb.co/XzNRYfp/mathgenius-thumb.jpg",
-      "banner": "https://i.ibb.co/tmWdRpL/mathgenius-banner.jpg",
+      "thumbnail": "https://i.ibb.co.com/QGw22BR/mathematics-puzzle-logo-template-design-316488-5174.jpg",
+      "banner": "https://i.ibb.co.com/ccmQc0fr/360-F-431518365-2-XWc-Yi-Utel-Iu9eeed38j-Gbg-JHNHg-Mbg-E.jpg",
       "downloads": 1800000,
       "category": "Education",
-      "rating": 4.6,
+      "rating": 5,
       "description": "Master math concepts from basic arithmetic to advanced algebra."
     }
   ]
