@@ -1,0 +1,107 @@
+[
+    // === Productivity Apps ===
+    {
+      "id": "prod001",
+      "name": "TaskFlow",
+      "developer": "FlowTech Inc.",
+      "thumbnail": "https://i.ibb.co/0V7wBtd/taskflow-thumb.jpg",
+      "banner": "https://i.ibb.co/2dYrLJG/taskflow-banner.jpg",
+      "downloads": 1200000,
+      "category": "Productivity",
+      "rating": 4.5,
+      "description": "TaskFlow helps you manage your daily to-dos and track productivity effortlessly."
+    },
+    {
+      "id": "prod002",
+      "name": "FocusMate",
+      "developer": "ZenApps",
+      "thumbnail": "https://i.ibb.co/gSFHzVF/focusmate-thumb.jpg",
+      "banner": "https://i.ibb.co/GnRnmmr/focusmate-banner.jpg",
+      "downloads": 850000,
+      "category": "Productivity",
+      "rating": 4.2,
+      "description": "FocusMate boosts your concentration with focus sessions and minimal UI."
+    },
+    {
+      "id": "prod003",
+      "name": "NoteWizard",
+      "developer": "SmartSoft Ltd.",
+      "thumbnail": "https://i.ibb.co/tM9HxdH/notewizard-thumb.jpg",
+      "banner": "https://i.ibb.co/BLRFFVk/notewizard-banner.jpg",
+      "downloads": 1500000,
+      "category": "Productivity",
+      "rating": 4.7,
+      "description": "Take, organize, and sync your notes across all your devices with ease."
+    },
+  
+    // === Health Apps ===
+    {
+      "id": "health001",
+      "name": "FitTrack",
+      "developer": "HealthPlus",
+      "thumbnail": "https://i.ibb.co/qCV1mFc/fittrack-thumb.jpg",
+      "banner": "https://i.ibb.co/X2b7W8S/fittrack-banner.jpg",
+      "downloads": 2000000,
+      "category": "Health",
+      "rating": 4.6,
+      "description": "Track your fitness goals, workouts, and progress with FitTrack."
+    },
+    {
+      "id": "health002",
+      "name": "MindRelax",
+      "developer": "CalmMind Studios",
+      "thumbnail": "https://i.ibb.co/NVRjj4S/mindrelax-thumb.jpg",
+      "banner": "https://i.ibb.co/Ykb72tb/mindrelax-banner.jpg",
+      "downloads": 950000,
+      "category": "Health",
+      "rating": 4.3,
+      "description": "Meditation, breathing exercises, and sleep sounds in one app."
+    },
+    {
+      "id": "health003",
+      "name": "WaterBuddy",
+      "developer": "HydroApps",
+      "thumbnail": "https://i.ibb.co/W0VHTj0/waterbuddy-thumb.jpg",
+      "banner": "https://i.ibb.co/N96vsK4/waterbuddy-banner.jpg",
+      "downloads": 600000,
+      "category": "Health",
+      "rating": 4.1,
+      "description": "Reminds you to stay hydrated and tracks your daily water intake."
+    },
+  
+    // === Education Apps ===
+    {
+      "id": "edu001",
+      "name": "Programming Hero",
+      "developer": "Programming Hero Ltd.",
+      "thumbnail": "https://i.ibb.co/sWbb4Z5/programming-hero-thumb.jpg",
+      "banner": "https://i.ibb.co/vj5rT68/programming-hero-banner.jpg",
+      "downloads": 3500000,
+      "category": "Education",
+      "rating": 4.8,
+      "description": "Fun and interactive way to learn programming from scratch."
+    },
+    {
+      "id": "edu002",
+      "name": "LinguaLearn",
+      "developer": "LangTech",
+      "thumbnail": "https://i.ibb.co/XyPqbCB/lingualearn-thumb.jpg",
+      "banner": "https://i.ibb.co/w4qpbVg/lingualearn-banner.jpg",
+      "downloads": 2200000,
+      "category": "Education",
+      "rating": 4.4,
+      "description": "Learn multiple languages with engaging lessons and quizzes."
+    },
+    {
+      "id": "edu003",
+      "name": "MathGenius",
+      "developer": "SmartEdu",
+      "thumbnail": "https://i.ibb.co/XzNRYfp/mathgenius-thumb.jpg",
+      "banner": "https://i.ibb.co/tmWdRpL/mathgenius-banner.jpg",
+      "downloads": 1800000,
+      "category": "Education",
+      "rating": 4.6,
+      "description": "Master math concepts from basic arithmetic to advanced algebra."
+    }
+  ]
+  

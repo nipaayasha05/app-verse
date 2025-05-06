@@ -50,16 +50,18 @@ const Navbar = () => {
                   </NavLink>
                 </li>
 
-                <li>
-                  <NavLink
-                    to="/profile"
-                    className={({ isActive }) =>
-                      isActive ? "font-semibold text-red-400" : ""
-                    }
-                  >
-                    Profile
-                  </NavLink>
-                </li>
+                {user && (
+                  <li>
+                    <NavLink
+                      to="/profile"
+                      className={({ isActive }) =>
+                        isActive ? "font-semibold text-red-400" : ""
+                      }
+                    >
+                      Profile
+                    </NavLink>
+                  </li>
+                )}
               </ul>
             </div>
 
@@ -78,16 +80,18 @@ const Navbar = () => {
                 </NavLink>
               </li>
 
-              <li>
-                <NavLink
-                  to="/profile"
-                  className={({ isActive }) =>
-                    isActive ? "text-red-400 font-semibold" : ""
-                  }
-                >
-                  Profile
-                </NavLink>
-              </li>
+              {user && (
+                <li>
+                  <NavLink
+                    to="/profile"
+                    className={({ isActive }) =>
+                      isActive ? "font-semibold text-red-400" : ""
+                    }
+                  >
+                    Profile
+                  </NavLink>
+                </li>
+              )}
             </ul>
           </div>
           <div className="navbar-end">
