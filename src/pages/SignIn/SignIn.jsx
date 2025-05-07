@@ -8,6 +8,7 @@ import { Link, NavLink } from "react-router";
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
 import { FcGoogle } from "react-icons/fc";
+import toast from "react-hot-toast";
 
 const SignIn = () => {
   const { handleLogin, setUser, provider } = useContext(valueContext);
@@ -25,8 +26,9 @@ const SignIn = () => {
       .then((userCredential) => {
         // Signed in
         const currentUser = userCredential.user;
+        toast.success("User LogIn Successfully");
 
-        alert("User LogIn successfully");
+        // alert("User LogIn successfully");
         console.log(currentUser);
       })
       .catch((error) => {
@@ -42,6 +44,7 @@ const SignIn = () => {
       .then((result) => {
         const currentUser = result.user;
         setUser(currentUser);
+        toast.success("User LogIn Successfully");
         console.log(currentUser);
       })
       .catch((error) => {});
@@ -51,7 +54,7 @@ const SignIn = () => {
     console.log(emailRef.current.value);
     const email = emailRef.current.value;
     sendPasswordResetEmail(auth, email).then(() => {
-      alert("A password reset email is sent.please check your email");
+      toast.success("A password reset email is sent.please check your email");
     });
   };
 

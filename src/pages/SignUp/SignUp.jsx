@@ -9,6 +9,7 @@ import {
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
 import { FcGoogle } from "react-icons/fc";
+import toast from "react-hot-toast";
 
 const SignUp = () => {
   const { handleSignup, setUser, updateUser, provider } =
@@ -23,17 +24,17 @@ const SignUp = () => {
     const password = e.target.password.value;
 
     if (password.length < 6) {
-      alert("password must be grater than 6");
+      toast.error("password must be grater than 6");
       return;
     }
 
     if (!/[a-z]/.test(password)) {
-      alert("password must contain at least one lower case letter");
+      toast.error("password must contain at least one lower case letter");
       return;
     }
 
     if (!/[A-Z]/.test(password)) {
-      alert("password must contain at least one upper case letter");
+      toast.error("password must contain at least one upper case letter");
       return;
     }
 
@@ -44,7 +45,7 @@ const SignUp = () => {
         updateUser({ displayName: fullname, photoURL: photo });
         setUser({ ...user, displayName: fullname, photoURL: photo });
         console.log(user);
-        alert("User Register successfully");
+        toast.success("User Register successfully");
       })
       .catch((error) => {
         const errorCode = error.code;
@@ -58,6 +59,7 @@ const SignUp = () => {
       .then((result) => {
         const currentUser = result.user;
         setUser(currentUser);
+        toast.success("User LogIn Successfully");
         console.log(currentUser);
       })
       .catch((error) => {});
