@@ -1,11 +1,14 @@
-import React, { createContext, useEffect, useState } from "react";
+import React, { createContext, useEffect, useRef, useState } from "react";
 import { Outlet } from "react-router";
 import Navbar from "../components/Navbar/Navbar";
 import {
   createUserWithEmailAndPassword,
   GoogleAuthProvider,
   onAuthStateChanged,
+  sendEmailVerification,
+  sendPasswordResetEmail,
   signInWithEmailAndPassword,
+  signInWithPopup,
   signOut,
   updateProfile,
 } from "firebase/auth";
@@ -16,6 +19,7 @@ export const valueContext = createContext();
 const RootLayout = () => {
   const [user, setUser] = useState(null);
   // console.log(user);
+  const emailRef = useRef();
   const handleLogin = (email, password) => {
     // console.log("Inside handle login", email, password);
     return signInWithEmailAndPassword(auth, email, password);
@@ -39,6 +43,10 @@ const RootLayout = () => {
     return updateProfile(auth.currentUser, updatedData);
   };
   const provider = new GoogleAuthProvider();
+
+  const handleGoogleSignIn = (email, provider) => {
+    return signInWithPopup(email, provider);
+  };
   const contextValues = {
     handleLogin,
     handleSignup,
@@ -47,6 +55,7 @@ const RootLayout = () => {
     handleLogOut,
     provider,
     updateUser,
+    handleGoogleSignIn,
   };
 
   useEffect(() => {

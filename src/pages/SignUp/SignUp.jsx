@@ -11,7 +11,8 @@ import { valueContext } from "../../RootLayout/RootLayout";
 import { FcGoogle } from "react-icons/fc";
 
 const SignUp = () => {
-  const { handleSignup, setUser, updateUser } = useContext(valueContext);
+  const { handleSignup, setUser, updateUser, provider } =
+    useContext(valueContext);
   console.log(handleSignup);
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -50,8 +51,6 @@ const SignUp = () => {
         const errorMessage = error.message;
       });
   };
-
-  const provider = new GoogleAuthProvider();
 
   const handleGoogleSignUp = () => {
     console.log("signIn");

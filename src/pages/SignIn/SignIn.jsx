@@ -1,5 +1,9 @@
-import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
-import React, { useContext, useEffect } from "react";
+import {
+  GoogleAuthProvider,
+  sendPasswordResetEmail,
+  signInWithPopup,
+} from "firebase/auth";
+import React, { useContext, useEffect, useRef } from "react";
 import { Link, NavLink } from "react-router";
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
@@ -8,6 +12,8 @@ import { FcGoogle } from "react-icons/fc";
 const SignIn = () => {
   const { handleLogin, setUser, provider } = useContext(valueContext);
   // console.log(contextValue);
+
+  const emailRef = useRef();
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -29,7 +35,6 @@ const SignIn = () => {
         console.log(errorCode, errorMessage);
       });
   };
-  // const provider = new GoogleAuthProvider();
 
   const handleGoogleSignIn = () => {
     console.log("signIn");
@@ -40,6 +45,14 @@ const SignIn = () => {
         console.log(currentUser);
       })
       .catch((error) => {});
+  };
+
+  const handleForgetPassword = () => {
+    console.log(emailRef.current.value);
+    const email = emailRef.current.value;
+    sendPasswordResetEmail(auth, email).then(() => {
+      alert("A password reset email is sent.please check your email");
+    });
   };
 
   useEffect(() => {
@@ -60,6 +73,7 @@ const SignIn = () => {
               name="email"
               className="input"
               placeholder="Email"
+              ref={emailRef}
               required
             />
             {/* password */}
@@ -72,7 +86,12 @@ const SignIn = () => {
               required
             />
             <div>
-              <a className="link link-hover">Forgot password?</a>
+              <button
+                onClick={() => handleForgetPassword()}
+                className="link link-hover"
+              >
+                Forgot password?
+              </button>
             </div>
 
             {/* google */}
