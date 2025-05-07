@@ -14,10 +14,10 @@ export const router = createBrowserRouter([
     path: "/",
     Component: RootLayout,
     children: [
-      {
-        path: "/",
-        element: <Home></Home>,
-      },
+      // {
+      //   path: "/",
+      //   element: <Home></Home>,
+      // },
       {
         path: "/about",
         element: <About></About>,
@@ -39,7 +39,7 @@ export const router = createBrowserRouter([
         element: <Profile></Profile>,
       },
       {
-        path: "/apps",
+        path: "/",
         element: <Apps></Apps>,
         loader: () => fetch("/data.json"),
         hydrateFallbackElement: <h3>loading</h3>,

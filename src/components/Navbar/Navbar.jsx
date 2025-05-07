@@ -36,7 +36,7 @@ const Navbar = () => {
             >
               <li>
                 <NavLink
-                  to="/apps"
+                  to="/"
                   className={({ isActive }) =>
                     isActive ? "font-semibold text-red-400" : ""
                   }
@@ -57,6 +57,17 @@ const Navbar = () => {
                   </NavLink>
                 </li>
               )}
+
+              <li>
+                <NavLink
+                  to="/about"
+                  className={({ isActive }) =>
+                    isActive ? "font-semibold text-red-400" : ""
+                  }
+                >
+                  About
+                </NavLink>
+              </li>
             </ul>
           </div>
           <div className="flex items-center gap-2">
@@ -69,7 +80,7 @@ const Navbar = () => {
           <ul className="menu menu-horizontal px-1">
             <li>
               <NavLink
-                to="/apps"
+                to="/"
                 className={({ isActive }) =>
                   isActive ? "text-red-400 font-semibold" : ""
                 }
@@ -90,6 +101,16 @@ const Navbar = () => {
                 </NavLink>
               </li>
             )}
+            <li>
+              <NavLink
+                to="/about"
+                className={({ isActive }) =>
+                  isActive ? "font-semibold text-red-400" : ""
+                }
+              >
+                About
+              </NavLink>
+            </li>
           </ul>
         </div>
         <div className="navbar-end">

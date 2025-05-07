@@ -10,7 +10,7 @@ const Rating = ({ app }) => {
       onClick={() => navigate(`/appDetails/${app.id}`)}
       className="  px-1 rounded-xl  w-3/12 hover:bg-gray-200 mx-auto p-3 "
     >
-      <div className=" ">
+      <div className="pb-2 ">
         <img
           className=" w-[350px] sm:w-[350px] md:w-[200px] border border-gray-200 rounded-4xl p-2 bg-gray-100 "
           src={app.thumbnail}

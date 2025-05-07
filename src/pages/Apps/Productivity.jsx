@@ -9,7 +9,7 @@ const Productivity = ({ app }) => {
       onClick={() => navigate(`/appDetails/${app.id}`)}
       className="container rounded-xl hover:bg-gray-200 w-3/12 mx-auto p-2"
     >
-      <div className=" ">
+      <div className="pb-2 ">
         <img
           className="w-[350px] sm:w-[350px] md:w-[200px] border border-gray-200 rounded-4xl p-2 bg-gray-100 "
           src={app.thumbnail}

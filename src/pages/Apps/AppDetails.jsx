@@ -3,6 +3,8 @@ import { FaStar } from "react-icons/fa";
 import { useLoaderData, useParams } from "react-router";
 import { GoDotFill } from "react-icons/go";
 import Slider from "./slider";
+import Rating from "../Review/Rating";
+import Comment from "../Review/Comment";
 
 const AppDetails = () => {
   const data = useLoaderData();
@@ -116,6 +118,8 @@ const AppDetails = () => {
           </div>
         </div>
       </div>
+      <Rating></Rating>
+      <Comment></Comment>
     </div>
   );
 };
