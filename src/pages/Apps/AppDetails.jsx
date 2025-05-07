@@ -1,17 +1,22 @@
-import React from "react";
+import React, { useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { useLoaderData, useParams } from "react-router";
 import { GoDotFill } from "react-icons/go";
+import Slider from "./slider";
 
 const AppDetails = () => {
   const data = useLoaderData();
   //   console.log(data);
   const { id } = useParams();
   //   console.log(id);
+  const [install, setInstall] = useState(false);
 
   const singleApp = data.find((app) => app.id == id);
-  console.log(singleApp);
+  // console.log(singleApp);
 
+  const handleInstall = () => {
+    setInstall(!install);
+  };
   const {
     name,
     developer,
@@ -29,18 +34,31 @@ const AppDetails = () => {
       {" "}
       <div className="mx-auto space-y-2 w-8/12 ">
         <img className=" " src={banner} alt="" />
-        <div className="  flex gap-2 flex-col sm:flex-col md:flex-row items-center justify-start">
-          <img className="w-24" src={thumbnail} alt="" />
-          <div className="">
-            <p className="text-xl text-gray-700 font-bold">{name}</p>
-            <div className="flex items-center gap-1 text-orange-400">
-              {Array.from({ length: rating }).map((_, i) => (
-                <FaStar key={i} />
-              ))}
-              <span className="ml-2 text-gray-500 font-semibold">{rating}</span>
+        <div className="flex justify-between items-center">
+          <div className="  flex gap-2 flex-col sm:flex-col md:flex-row items-center justify-start">
+            <img className="w-24" src={thumbnail} alt="" />
+            <div className="">
+              <p className="text-xl text-gray-700 font-bold">{name}</p>
+              <div className="flex items-center gap-1 text-orange-400">
+                {Array.from({ length: rating }).map((_, i) => (
+                  <FaStar key={i} />
+                ))}
+                <span className="ml-2 text-gray-500 font-semibold">
+                  {rating}
+                </span>
+              </div>
             </div>
           </div>
+          <div>
+            <button
+              onClick={handleInstall}
+              className="btn text-xl bg-gray-500 text-white"
+            >
+              {install ? "Uninstall" : "Install"}
+            </button>
+          </div>
         </div>
+
         <p className="text-xl text-gray-600">{description}</p>
         <p>
           <span className="text-xl font-bold text-gray-700">Developer :</span>{" "}

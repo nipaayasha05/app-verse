@@ -59,9 +59,12 @@ const Navbar = () => {
               )}
             </ul>
           </div>
-
-          <img className="w-15 " src={logo} alt="" />
+          <div className="flex items-center gap-2">
+            <img className="w-15 " src={logo} alt="" />
+            <h3 className="text-3xl  hidden sm:block  font-bold">AppVerse</h3>
+          </div>
         </div>
+
         <div className="navbar-center hidden lg:flex">
           <ul className="menu menu-horizontal px-1">
             <li>
