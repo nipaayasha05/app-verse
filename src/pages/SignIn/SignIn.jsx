@@ -1,5 +1,5 @@
 import { GoogleAuthProvider, signInWithPopup } from "firebase/auth";
-import React, { useContext } from "react";
+import React, { useContext, useEffect } from "react";
 import { Link, NavLink } from "react-router";
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
@@ -19,6 +19,8 @@ const SignIn = () => {
       .then((userCredential) => {
         // Signed in
         const currentUser = userCredential.user;
+
+        alert("User LogIn successfully");
         console.log(currentUser);
       })
       .catch((error) => {
@@ -39,6 +41,10 @@ const SignIn = () => {
       })
       .catch((error) => {});
   };
+
+  useEffect(() => {
+    document.title = "SignIn";
+  }, []);
   return (
     <div className="flex justify-center min-h-screen items-center m-3">
       <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl m-3">

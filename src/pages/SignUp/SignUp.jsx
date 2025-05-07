@@ -1,4 +1,4 @@
-import React, { useContext } from "react";
+import React, { useContext, useEffect } from "react";
 import { NavLink } from "react-router";
 import {
   getAuth,
@@ -43,7 +43,7 @@ const SignUp = () => {
         updateUser({ displayName: fullname, photoURL: photo });
         setUser({ ...user, displayName: fullname, photoURL: photo });
         console.log(user);
-        alert("User sign up successfully");
+        alert("User Register successfully");
       })
       .catch((error) => {
         const errorCode = error.code;
@@ -63,6 +63,10 @@ const SignUp = () => {
       })
       .catch((error) => {});
   };
+
+  useEffect(() => {
+    document.title = "SignUp";
+  }, []);
 
   return (
     <div className="flex justify-center min-h-screen items-center">

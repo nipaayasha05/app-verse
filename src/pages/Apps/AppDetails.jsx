@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { useLoaderData, useParams } from "react-router";
 import { GoDotFill } from "react-icons/go";
@@ -31,6 +31,10 @@ const AppDetails = () => {
     features,
     reviews,
   } = singleApp;
+
+  useEffect(() => {
+    document.title = "Apps-Details";
+  }, []);
   return (
     <div className="container  mx-auto py-10">
       {" "}

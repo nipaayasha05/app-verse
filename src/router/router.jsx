@@ -8,6 +8,7 @@ import SignUp from "../pages/SignUp/SignUp";
 import Profile from "../pages/Profile/Profile";
 import Apps from "../pages/Apps/Apps";
 import AppDetails from "../pages/Apps/AppDetails";
+import PrivateRoute from "../components/PrivateRoute/PrivateRoute";
 
 export const router = createBrowserRouter([
   {
@@ -36,7 +37,11 @@ export const router = createBrowserRouter([
       },
       {
         path: "/profile",
-        element: <Profile></Profile>,
+        element: (
+          <PrivateRoute>
+            <Profile></Profile>
+          </PrivateRoute>
+        ),
       },
       {
         path: "/",
@@ -46,7 +51,11 @@ export const router = createBrowserRouter([
       },
       {
         path: "/appDetails/:id",
-        element: <AppDetails></AppDetails>,
+        element: (
+          <PrivateRoute>
+            <AppDetails></AppDetails>
+          </PrivateRoute>
+        ),
         loader: () => fetch("/data.json"),
         hydrateFallbackElement: <h3>loading</h3>,
       },

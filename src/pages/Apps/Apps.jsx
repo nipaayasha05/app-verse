@@ -31,6 +31,10 @@ const Apps = () => {
     // console.log(ratingApps);
   }, [data]);
 
+  useEffect(() => {
+    document.title = "Home";
+  }, []);
+
   return (
     <div className="container mx-auto space-y-8 py-10">
       <Slider></Slider>

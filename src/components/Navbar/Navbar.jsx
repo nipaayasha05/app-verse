@@ -127,6 +127,18 @@ const Navbar = () => {
               {user?.email}
             </p>
           </div>
+          {user ? (
+            ""
+          ) : (
+            <button
+              onClick={() => navigate("/signup")}
+              className={`self-center px-8 py-3 font-semibold rounded ${
+                pathname == "/signup" ? "text-red-400" : ""
+              }`}
+            >
+              Register
+            </button>
+          )}
 
           {user ? (
             <button
@@ -142,7 +154,7 @@ const Navbar = () => {
                 pathname == "/signin" ? "text-red-400" : ""
               }`}
             >
-              Sign in
+              LogIn
             </button>
           )}
         </div>
