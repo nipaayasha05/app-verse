@@ -6,7 +6,7 @@ import logo from "../../assets/logo.png";
 const Navbar = () => {
   const navigate = useNavigate();
   const { pathname } = useLocation();
-  // console.log(pathname);
+
   const { handleLogOut, user } = useContext(valueContext);
   return (
     <div className="navbar border-b border-gray-300  bg-base-100  text-black ">

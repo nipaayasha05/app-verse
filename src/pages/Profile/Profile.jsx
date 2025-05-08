@@ -8,7 +8,7 @@ const Profile = () => {
     e.preventDefault();
     const fullname = e.target.fullname.value;
     const photo = e.target.photo.value;
-    console.log(fullname, photo);
+
     updateUser({
       displayName: fullname,
       photoURL: photo,
@@ -28,7 +28,7 @@ const Profile = () => {
   useEffect(() => {
     document.title = "AppVerse || Profile";
   }, []);
-  //   console.log(user);
+
   return (
     <div className="mt-10 mb-10 mx-auto rounded-box shadow-md shadow-gray-500 w-[350px] m-3 py-5">
       <img

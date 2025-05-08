@@ -1,16 +1,15 @@
-import React, { useContext, useEffect } from "react";
-import { valueContext } from "../../RootLayout/RootLayout";
+import React, { useEffect } from "react";
+
 import { useLoaderData } from "react-router";
 import Cat from "./Cat";
 
 const Category = () => {
   const data = useLoaderData();
-  console.log(data);
+
   useEffect(() => {
     document.title = "AppVerse || All Categories";
   }, []);
-  const { user } = useContext(valueContext);
-  // console.log(user);
+
   return (
     <div>
       {" "}

@@ -12,7 +12,7 @@ const Rating = () => {
   ];
 
   return (
-    <div className="flex bg-white items-center justify-between   rounded-md min-w-[600px]  p-2">
+    <div className="flex bg-white items-center justify-between   rounded-md   p-2">
       <div className="p-2 text-base font-semibold"></div>
       <div className="flex gap-4 p-2">
         {Array.from({ length: 5 }).map((_, index) => (
@@ -28,9 +28,9 @@ const Rating = () => {
           </div>
         ))}
       </div>
-
+      <br />
       {
-        <div>
+        <div className="flex flex-col">
           {stars > 0 ? (
             <div
               className="font-semibold min-w-[60px] p-2"
@@ -39,7 +39,7 @@ const Rating = () => {
               {ratingData[stars - 1]?.label}
             </div>
           ) : (
-            <p className="font-semibold text-gray-400">No ratings yet...</p>
+            <p className="font-semibold text-gray-400"> </p>
           )}
         </div>
       }

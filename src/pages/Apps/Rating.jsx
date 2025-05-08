@@ -4,7 +4,7 @@ import { useNavigate } from "react-router";
 
 const Rating = ({ app }) => {
   const navigate = useNavigate();
-  // console.log(app);
+
   return (
     <div
       onClick={() => navigate(`/appDetails/${app.id}`)}

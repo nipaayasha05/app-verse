@@ -9,7 +9,7 @@ import Popular from "./popular";
 
 const Apps = () => {
   const data = useLoaderData();
-  // console.log(data);
+
   const [category, setCategory] = useState([]);
   const [categoryE, setCategoryE] = useState([]);
   const [categoryH, setCategoryH] = useState([]);
@@ -28,11 +28,6 @@ const Apps = () => {
     setCategoryP(productivityApps);
     setCategoryH(healthApps);
     setCategoryPopular(popularApps);
-
-    // console.log(educationApps);
-    // console.log(productivityApps);
-    // console.log(healthApps);
-    // console.log(popularApps);
   }, [data]);
 
   useEffect(() => {

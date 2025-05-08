@@ -1,11 +1,6 @@
 import React, { useContext, useEffect } from "react";
 import { NavLink, useLocation, useNavigate } from "react-router";
-import {
-  getAuth,
-  createUserWithEmailAndPassword,
-  signInWithPopup,
-  GoogleAuthProvider,
-} from "firebase/auth";
+import { signInWithPopup, GoogleAuthProvider } from "firebase/auth";
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
 import { FcGoogle } from "react-icons/fc";
@@ -17,10 +12,10 @@ const SignUp = () => {
   const location = useLocation();
   const from = location?.state?.from;
   const navigate = useNavigate();
-  console.log(handleSignup);
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    // console.log(e.target.fullname.value);
+
     const fullname = e.target.fullname.value;
     const email = e.target.email.value;
     const photo = e.target.photo.value;
@@ -47,7 +42,7 @@ const SignUp = () => {
         const user = userCredential.user;
         updateUser({ displayName: fullname, photoURL: photo });
         setUser({ ...user, displayName: fullname, photoURL: photo });
-        console.log(user);
+
         navigate(from ? from : "/");
         toast.success("User Register successfully");
       })
@@ -58,14 +53,12 @@ const SignUp = () => {
   };
 
   const handleGoogleSignUp = () => {
-    console.log("signIn");
     signInWithPopup(auth, provider)
       .then((result) => {
         const currentUser = result.user;
         setUser(currentUser);
         navigate(from ? from : "/");
         toast.success("User LogIn Successfully");
-        console.log(currentUser);
       })
       .catch((error) => {});
   };

@@ -1,14 +1,11 @@
-import React, { createContext, useEffect, useRef, useState } from "react";
+import React, { createContext, useEffect, useState } from "react";
 import { Outlet, useNavigate } from "react-router";
 import Navbar from "../components/Navbar/Navbar";
 import {
   createUserWithEmailAndPassword,
   GoogleAuthProvider,
   onAuthStateChanged,
-  sendEmailVerification,
-  sendPasswordResetEmail,
   signInWithEmailAndPassword,
-  signInWithPopup,
   signOut,
   updateProfile,
 } from "firebase/auth";
@@ -22,12 +19,10 @@ export const valueContext = createContext();
 const RootLayout = () => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
-  // console.log(user);
 
   const { state } = useNavigate();
 
   const handleLogin = (email, password) => {
-    // console.log("Inside handle login", email, password);
     return signInWithEmailAndPassword(auth, email, password);
   };
 
@@ -38,12 +33,9 @@ const RootLayout = () => {
   const handleLogOut = () => {
     signOut(auth)
       .then(() => {
-        // Sign-out successful.
         toast.success("User LogOut Successfully");
       })
-      .catch((error) => {
-        // An error happened.
-      });
+      .catch((error) => {});
   };
 
   const updateUser = (updatedData) => {
@@ -64,18 +56,8 @@ const RootLayout = () => {
 
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
-      // console.log(currentUser);
       setUser(currentUser);
       setLoading(false);
-      // if (user) {
-      //   // User is signed in, see docs for a list of available properties
-      //   // https://firebase.google.com/docs/reference/js/auth.user
-      //   const uid = currentUser.uid;
-      //   // ...
-      // } else {
-      //   // User is signed out
-      //   // ...
-      // }
     });
     return () => {
       unsubscribe();

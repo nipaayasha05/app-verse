@@ -12,7 +12,7 @@ import toast from "react-hot-toast";
 
 const SignIn = () => {
   const { handleLogin, setUser, provider } = useContext(valueContext);
-  // console.log(contextValue);
+
   const location = useLocation();
   const from = location?.state?.from;
   const navigate = useNavigate();
@@ -23,40 +23,31 @@ const SignIn = () => {
     e.preventDefault();
     const email = e.target.email.value;
     const password = e.target.password.value;
-    // console.log(email, password);
 
     handleLogin(email, password)
       .then((userCredential) => {
-        // Signed in
         const currentUser = userCredential.user;
         navigate(from ? from : "/");
         toast.success("User LogIn Successfully");
-
-        // alert("User LogIn successfully");
-        console.log(currentUser);
       })
       .catch((error) => {
         const errorCode = error.code;
         const errorMessage = error.message;
-        console.log(errorCode, errorMessage);
       });
   };
 
   const handleGoogleSignIn = () => {
-    console.log("signIn");
     signInWithPopup(auth, provider)
       .then((result) => {
         const currentUser = result.user;
         setUser(currentUser);
         navigate(from ? from : "/");
         toast.success("User LogIn Successfully");
-        console.log(currentUser);
       })
       .catch((error) => {});
   };
 
   const handleForgetPassword = () => {
-    console.log(emailRef.current.value);
     const email = emailRef.current.value;
     sendPasswordResetEmail(auth, email).then(() => {
       toast.success("A password reset email is sent.please check your email");

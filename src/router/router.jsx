@@ -1,8 +1,8 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "../RootLayout/RootLayout";
-import Home from "../pages/Home/Home";
-import About from "../pages/Category/Category";
-import Blog from "../pages/Blog/Blog";
+// import Home from "../pages/Home/Home";
+// import About from "../pages/Category/Category";
+// import Blog from "../pages/Blog/Blog";
 import SignIn from "../pages/SignIn/SignIn";
 import SignUp from "../pages/SignUp/SignUp";
 import Profile from "../pages/Profile/Profile";

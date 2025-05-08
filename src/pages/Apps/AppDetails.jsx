@@ -8,13 +8,12 @@ import Comment from "../Review/Comment";
 
 const AppDetails = () => {
   const data = useLoaderData();
-  //   console.log(data);
+
   const { id } = useParams();
-  //   console.log(id);
+
   const [install, setInstall] = useState(false);
 
   const singleApp = data.find((app) => app.id == id);
-  // console.log(singleApp);
 
   const handleInstall = () => {
     setInstall(!install);
@@ -36,12 +35,12 @@ const AppDetails = () => {
     document.title = "AppVerse || Apps-Details";
   }, []);
   return (
-    <div className="container  mx-auto py-10">
+    <div className="container    mx-auto py-10">
       {" "}
-      <div className="mx-auto space-y-2 w-8/12 ">
+      <div className="mx-auto space-y-2  w-11/12 ">
         <img className="w-full rounded-xl" src={banner} alt="" />
         <div className="flex justify-between items-center">
-          <div className="  flex gap-2 flex-col sm:flex-col md:flex-row items-center justify-start">
+          <div className=" flex gap-2 flex-col sm:flex-col md:flex-row items-center justify-start">
             <img className="w-24" src={thumbnail} alt="" />
             <div className="">
               <p className="text-xl text-gray-700 font-bold">{name}</p>
@@ -65,7 +64,7 @@ const AppDetails = () => {
           </div>
         </div>
 
-        <p className="text-xl text-gray-600">{description}</p>
+        <p className="text-xl   text-gray-600">{description}</p>
         <p>
           <span className="text-xl font-bold text-gray-700">Developer :</span>{" "}
           <span className="text-xl text-gray-600"> {developer}</span>
@@ -121,9 +120,13 @@ const AppDetails = () => {
             </div>
           </div>
         </div>
+        <div className=" text-start w-3/12">
+          <p className="text-xl font-bold text-gray-700">Review Section</p>
+
+          <Rating></Rating>
+          <Comment></Comment>
+        </div>
       </div>
-      <Rating></Rating>
-      <Comment></Comment>
     </div>
   );
 };
