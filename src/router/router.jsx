@@ -16,6 +16,7 @@ export const router = createBrowserRouter([
   {
     path: "/",
     Component: RootLayout,
+    // errorElement: <ErrorPage></ErrorPage>,
     children: [
       // {
       //   path: "/",
@@ -62,10 +63,14 @@ export const router = createBrowserRouter([
         loader: () => fetch("/data.json"),
         hydrateFallbackElement: <Loading></Loading>,
       },
+      // {
+      //   path: "*",
+      //   element: <ErrorPage></ErrorPage>,
+      // },
     ],
   },
   {
-    path: "*",
+    path: "/*",
     element: <ErrorPage></ErrorPage>,
   },
 ]);

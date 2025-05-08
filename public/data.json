@@ -174,6 +174,63 @@
         "comment": "Excellent for brushing up on algebra!"
       }
     ]
+    },
+    {
+      "id": "pop001",
+    "name": "FitFuel",
+    "developer": "NutriCore",
+    "thumbnail": "https://i.ibb.co.com/4RjmcqMb/71cu-Veao-FZL.png",
+    "banner": "https://i.ibb.co.com/HDMTJVK9/flat-social-media-cover-template-nutritionist-23-2150147345.jpg",
+    "downloads": 2500000,
+    "category": "Popular",
+    "rating": 4,
+    "description": "FitFuel is a nutrition tracking app that lets you log meals, scan barcodes, and get personalized meal plans. Stay fit and eat smarter every day!",
+    "features": ["Calorie Counter", "Barcode Scanner", "Custom Meal Plans"],
+    "reviews": [
+      {
+        "user": "healthguru",
+        "rating": 4,
+        "comment": "Exactly what I needed to stay on track with my diet!"
+      }
+    ] 
+    },
+    {
+      "id": "social001",
+      "name": "WhatsApp",
+      "developer": "Meta Platforms",
+      "thumbnail": "https://i.ibb.co.com/XZKt54HR/green-whatsapp-icon-with-phone-it-1118577-8042.jpg",
+      "banner": "https://i.ibb.co.com/svF9Lh61/whatsapp-1411048-1280.jpg",
+      "downloads": 5000000000,
+      "category": "Popular",
+      "rating": 4,
+      "description": "WhatsApp is a fast, simple, and secure messaging and calling app used by over 2 billion people around the world. It offers end-to-end encryption, group chats, media sharing, and more.",
+      "features": ["Messaging", "Voice/video calls", "Media sharing"],
+      "reviews": [
+        {
+          "user": "chatlover",
+          "rating": 5,
+          "comment": "Can't live without it. Best messaging app ever!"
+        }
+      ]
+    },
+    {
+      "id": "pop003",
+      "name": "TripNinja",
+      "developer": "WanderTech",
+      "thumbnail": "https://i.ibb.co.com/PGTxg3WF/images-q-tbn-ANd9-Gc-QIc-R1-CY3-STvt-K-l-UF4dtne3q-RGXvek-Ecg-S6z-Lhlyp3-Ud-QWEIme-Yav-A9-QA-CB4-U6.jpg",
+      "banner": "https://i.ibb.co.com/Y46vytGn/luggage-blue-air-ticket-float-600nw-2170367829.jpg",
+      "downloads": 3200000,
+      "category": "Popular",
+      "rating": 4,
+      "description": "TripNinja helps plan smart itineraries, book flights & hotels, and explore local activities — all in one app. Travel smart, travel like a ninja.",
+      "features": ["Smart Itinerary", "Flight & Hotel Deals", "Nearby Experiences"],
+      "reviews": [
+        {
+          "user": "globetrotter88",
+          "rating": 5,
+          "comment": "My go-to app for any travel planning!"
+        }
+      ]
     }
   ]
   

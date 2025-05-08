@@ -12,7 +12,7 @@ const Rating = ({ app }) => {
     >
       <div className="pb-2 ">
         <img
-          className=" w-[350px] sm:w-[350px] md:w-[200px] border border-gray-200 rounded-4xl p-2 bg-gray-100 "
+          className=" w-[350px] sm:w-[350px] md:w-[200px] rounded-4xl p-2 bg-gray-100 border-2 border-t-gray-200 border-l-gray-300 border-r-gray-500 border-b-gray-400"
           src={app.thumbnail}
           alt=""
         />
