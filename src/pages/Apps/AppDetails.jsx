@@ -39,7 +39,7 @@ const AppDetails = () => {
     <div className="container  mx-auto py-10">
       {" "}
       <div className="mx-auto space-y-2 w-8/12 ">
-        <img className=" " src={banner} alt="" />
+        <img className="w-full rounded-xl" src={banner} alt="" />
         <div className="flex justify-between items-center">
           <div className="  flex gap-2 flex-col sm:flex-col md:flex-row items-center justify-start">
             <img className="w-24" src={thumbnail} alt="" />

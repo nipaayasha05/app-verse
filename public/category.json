@@ -1,0 +1,103 @@
+[
+    {
+      "id": "cat001",
+      "name": "Productivity",
+      "description": "Apps that help improve work efficiency and task management."
+    },
+    {
+      "id": "cat002",
+      "name": "Health",
+      "description": "Apps focused on fitness, nutrition, mental wellness, and healthcare tracking."
+    },
+    {
+      "id": "cat003",
+      "name": "Education",
+      "description": "Apps designed to help users learn new skills or academic subjects."
+    },
+    {
+      "id": "cat004",
+      "name": "Social Media",
+      "description": "Apps for connecting, sharing, and interacting with others online."
+    },
+    {
+      "id": "cat005",
+      "name": "Entertainment",
+      "description": "Apps for watching videos, listening to music, or playing games."
+    },
+    {
+      "id": "cat006",
+      "name": "Finance",
+      "description": "Apps for managing money, tracking expenses, or investing."
+    },
+    {
+      "id": "cat007",
+      "name": "Shopping",
+      "description": "Apps for online shopping, deals, and order tracking."
+    },
+    {
+      "id": "cat008",
+      "name": "Travel",
+      "description": "Apps that help with booking trips, navigation, or travel planning."
+    },
+    {
+      "id": "cat009",
+      "name": "Photography",
+      "description": "Apps for taking, editing, and managing photos or videos."
+    },
+    {
+      "id": "cat010",
+      "name": "News",
+      "description": "Apps that provide the latest news updates and breaking stories."
+    },
+    {
+      "id": "cat011",
+      "name": "Communication",
+      "description": "Apps for messaging, calling, or video chatting with others."
+    },
+    {
+      "id": "cat012",
+      "name": "Games",
+      "description": "Apps that provide entertainment through interactive gameplay."
+    },
+    {
+      "id": "cat013",
+      "name": "Utilities",
+      "description": "Tools like calculators, file managers, or system optimizers."
+    },
+    {
+      "id": "cat014",
+      "name": "Lifestyle",
+      "description": "Apps for hobbies, fashion, home, or personal routines."
+    },
+    {
+      "id": "cat015",
+      "name": "Food & Drink",
+      "description": "Apps for discovering recipes, ordering food, or finding restaurants."
+    },
+    {
+      "id": "cat016",
+      "name": "Business",
+      "description": "Apps for managing work, teams, projects, or business analytics."
+    },
+    {
+      "id": "cat017",
+      "name": "Weather",
+      "description": "Apps that provide weather forecasts and climate updates."
+    },
+    {
+      "id": "cat018",
+      "name": "Maps & Navigation",
+      "description": "Apps for GPS navigation, directions, and traffic info."
+    },
+    {
+      "id": "cat019",
+      "name": "Customization",
+      "description": "Apps for customizing phone themes, icons, or wallpapers."
+    },
+    {
+      "id": "cat020",
+      "name": "Books & Reference",
+      "description": "Apps for reading eBooks or accessing reference materials."
+    }
+  ]
+  

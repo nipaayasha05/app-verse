@@ -60,12 +60,12 @@ const Navbar = () => {
 
               <li>
                 <NavLink
-                  to="/about"
+                  to="/category"
                   className={({ isActive }) =>
                     isActive ? "font-semibold text-red-400" : ""
                   }
                 >
-                  About
+                  All Categories
                 </NavLink>
               </li>
             </ul>
@@ -103,12 +103,12 @@ const Navbar = () => {
             )}
             <li>
               <NavLink
-                to="/about"
+                to="/category"
                 className={({ isActive }) =>
                   isActive ? "font-semibold text-red-400" : ""
                 }
               >
-                About
+                All Categories
               </NavLink>
             </li>
           </ul>

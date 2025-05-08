@@ -30,10 +30,20 @@ const Profile = () => {
   }, []);
   //   console.log(user);
   return (
-    <div>
-      <form onSubmit={handleUpdate}>
+    <div className="mt-10 mb-10 mx-auto rounded-box shadow-md shadow-gray-500 w-[350px] m-3 py-5">
+      <img
+        className="mx-auto w-[250px]  rounded-xl "
+        src={user?.photoURL}
+        alt=""
+      />
+      <p className="text-center">{user?.displayName}</p>
+
+      <p className="text-center"> {user?.email}</p>
+
+      <form className="text-center space-y-1" onSubmit={handleUpdate}>
         {/* {user.photoURL} */}
         <label className="label">Name</label>
+        <br />
         <input
           type="text"
           name="fullname"
@@ -42,22 +52,23 @@ const Profile = () => {
         />
         <br />
         <label className="label">Photo URL</label>
+        <br />
         <input
           type="text"
           name="photo"
           className="input"
           placeholder="Photo URL"
         />
-        <button type="submit" className="btn">
-          Update
-        </button>
+        <br />
+        <div className=" ">
+          <button
+            type="submit"
+            className="btn mt-2 text-xl bg-gray-500 text-white "
+          >
+            Update
+          </button>
+        </div>
       </form>
-      {/* <img src={updateUser?.user?.photoURL} alt="" /> */}
-      <img src={user?.photoURL} alt="" />
-      {user?.displayName}
-      <br></br>
-      {user?.email}
-      {/* {updateUser?.user?.displayname} */}
     </div>
   );
 };
