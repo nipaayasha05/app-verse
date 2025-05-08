@@ -10,6 +10,7 @@ import Apps from "../pages/Apps/Apps";
 import AppDetails from "../pages/Apps/AppDetails";
 import PrivateRoute from "../components/PrivateRoute/PrivateRoute";
 import Loading from "../pages/Loading/Loading";
+import ErrorPage from "../pages/Error/ErrorPage";
 
 export const router = createBrowserRouter([
   {
@@ -62,5 +63,9 @@ export const router = createBrowserRouter([
         hydrateFallbackElement: <Loading></Loading>,
       },
     ],
+  },
+  {
+    path: "*",
+    element: <ErrorPage></ErrorPage>,
   },
 ]);

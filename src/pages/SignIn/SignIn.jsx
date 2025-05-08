@@ -4,7 +4,7 @@ import {
   signInWithPopup,
 } from "firebase/auth";
 import React, { useContext, useEffect, useRef } from "react";
-import { Link, NavLink } from "react-router";
+import { Link, NavLink, useLocation, useNavigate } from "react-router";
 import { auth } from "../../firebase/firebase.config";
 import { valueContext } from "../../RootLayout/RootLayout";
 import { FcGoogle } from "react-icons/fc";
@@ -13,6 +13,9 @@ import toast from "react-hot-toast";
 const SignIn = () => {
   const { handleLogin, setUser, provider } = useContext(valueContext);
   // console.log(contextValue);
+  const location = useLocation();
+  const from = location?.state?.from;
+  const navigate = useNavigate();
 
   const emailRef = useRef();
 
@@ -26,6 +29,7 @@ const SignIn = () => {
       .then((userCredential) => {
         // Signed in
         const currentUser = userCredential.user;
+        navigate(from ? from : "/");
         toast.success("User LogIn Successfully");
 
         // alert("User LogIn successfully");
@@ -44,6 +48,7 @@ const SignIn = () => {
       .then((result) => {
         const currentUser = result.user;
         setUser(currentUser);
+        navigate(from ? from : "/");
         toast.success("User LogIn Successfully");
         console.log(currentUser);
       })

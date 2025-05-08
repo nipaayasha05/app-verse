@@ -15,6 +15,7 @@ import {
 import { auth } from "../firebase/firebase.config";
 import Loading from "../pages/Loading/Loading";
 import toast from "react-hot-toast";
+import Footer from "../components/Footer/Footer";
 
 export const valueContext = createContext();
 
@@ -85,7 +86,11 @@ const RootLayout = () => {
     <div>
       <valueContext.Provider value={contextValues}>
         <Navbar></Navbar>
-        {state == "loading" ? <Loading></Loading> : <Outlet></Outlet>}
+        <div className="min-h-[calc(100vh-288px)] ">
+          {state == "loading" ? <Loading></Loading> : <Outlet></Outlet>}
+        </div>
+
+        <Footer></Footer>
       </valueContext.Provider>
     </div>
   );

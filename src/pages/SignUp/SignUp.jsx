@@ -1,5 +1,5 @@
 import React, { useContext, useEffect } from "react";
-import { NavLink } from "react-router";
+import { NavLink, useLocation, useNavigate } from "react-router";
 import {
   getAuth,
   createUserWithEmailAndPassword,
@@ -14,6 +14,9 @@ import toast from "react-hot-toast";
 const SignUp = () => {
   const { handleSignup, setUser, updateUser, provider } =
     useContext(valueContext);
+  const location = useLocation();
+  const from = location?.state?.from;
+  const navigate = useNavigate();
   console.log(handleSignup);
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -45,6 +48,7 @@ const SignUp = () => {
         updateUser({ displayName: fullname, photoURL: photo });
         setUser({ ...user, displayName: fullname, photoURL: photo });
         console.log(user);
+        navigate(from ? from : "/");
         toast.success("User Register successfully");
       })
       .catch((error) => {
@@ -59,6 +63,7 @@ const SignUp = () => {
       .then((result) => {
         const currentUser = result.user;
         setUser(currentUser);
+        navigate(from ? from : "/");
         toast.success("User LogIn Successfully");
         console.log(currentUser);
       })

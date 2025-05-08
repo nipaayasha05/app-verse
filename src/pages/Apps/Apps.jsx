@@ -8,7 +8,7 @@ import Slider from "./slider";
 
 const Apps = () => {
   const data = useLoaderData();
-  console.log(data);
+  // console.log(data);
   const [category, setCategory] = useState([]);
   const [categoryE, setCategoryE] = useState([]);
   const [categoryH, setCategoryH] = useState([]);
