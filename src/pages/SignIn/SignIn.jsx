@@ -101,8 +101,6 @@ const SignIn = () => {
               <FcGoogle size={24} /> Login with Google
             </button>
 
-            {/* {error && <p className="text-red-400 text-xs">{error}</p>} */}
-
             <button type="submit" className="btn btn-neutral mt-4 mr-5">
               Login
             </button>

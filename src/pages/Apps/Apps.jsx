@@ -31,7 +31,7 @@ const Apps = () => {
   }, [data]);
 
   useEffect(() => {
-    document.title = "APPVerse || Home";
+    document.title = "AppVerse || Home";
   }, []);
 
   return (

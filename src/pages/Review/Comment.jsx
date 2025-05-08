@@ -18,7 +18,7 @@ const Comment = () => {
       <form onSubmit={handleSubmit}>
         <div>
           <input
-            className="w-10/12  h-10 border  "
+            className="w-[350px]  h-[100px] rounded-xl border  "
             type="text"
             name="name"
             id="name"
@@ -32,7 +32,8 @@ const Comment = () => {
           </button>
         </div>
       </form>
-      <p className="w-[350px] h-[100px] border">{text}</p>
+
+      <p className="w-[350px] h-[100px] border rounded-xl">{text}</p>
     </div>
   );
 };

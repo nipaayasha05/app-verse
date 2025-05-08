@@ -1,8 +1,5 @@
 import { createBrowserRouter } from "react-router";
 import RootLayout from "../RootLayout/RootLayout";
-// import Home from "../pages/Home/Home";
-// import About from "../pages/Category/Category";
-// import Blog from "../pages/Blog/Blog";
 import SignIn from "../pages/SignIn/SignIn";
 import SignUp from "../pages/SignUp/SignUp";
 import Profile from "../pages/Profile/Profile";
@@ -17,12 +14,8 @@ export const router = createBrowserRouter([
   {
     path: "/",
     Component: RootLayout,
-    // errorElement: <ErrorPage></ErrorPage>,
+
     children: [
-      // {
-      //   path: "/",
-      //   element: <Home></Home>,
-      // },
       {
         path: "/category",
         element: (
@@ -33,10 +26,7 @@ export const router = createBrowserRouter([
         loader: () => fetch("/category.json"),
         hydrateFallbackElement: <Loading></Loading>,
       },
-      // {
-      //   path: "/blog",
-      //   element: <Blog></Blog>,
-      // },
+
       {
         path: "/signin",
         element: <SignIn></SignIn>,
@@ -72,10 +62,6 @@ export const router = createBrowserRouter([
         loader: () => fetch("/data.json"),
         hydrateFallbackElement: <Loading></Loading>,
       },
-      // {
-      //   path: "*",
-      //   element: <ErrorPage></ErrorPage>,
-      // },
     ],
   },
   {

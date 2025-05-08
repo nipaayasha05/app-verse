@@ -101,7 +101,7 @@ const AppDetails = () => {
               src={`https://img.icons8.com/?size=40&id=7Ffvtg1xmgaV&format=png`}
               alt=""
             />
-            <div className="  ">
+            <div className=" space-y-2 ">
               {reviews.map((review, index) => (
                 <div
                   key={index}
