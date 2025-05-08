@@ -71,7 +71,7 @@ const SignUp = () => {
   };
 
   useEffect(() => {
-    document.title = "SignUp";
+    document.title = "AppVerse || Register";
   }, []);
 
   return (

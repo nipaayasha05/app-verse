@@ -33,7 +33,7 @@ const AppDetails = () => {
   } = singleApp;
 
   useEffect(() => {
-    document.title = "Apps-Details";
+    document.title = "AppVerse || Apps-Details";
   }, []);
   return (
     <div className="container  mx-auto py-10">

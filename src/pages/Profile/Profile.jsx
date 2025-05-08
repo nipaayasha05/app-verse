@@ -26,7 +26,7 @@ const Profile = () => {
   };
 
   useEffect(() => {
-    document.title = "Profile";
+    document.title = "AppVerse || Profile";
   }, []);
   //   console.log(user);
   return (

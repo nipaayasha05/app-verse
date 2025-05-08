@@ -11,7 +11,7 @@ const Popular = ({ app }) => {
     >
       <div className="pb-2 ">
         <img
-          className="w-[350px] sm:w-[350px] md:w-[200px] border-2 border-t-red-200 border-l-amber-300 border-r-gray-300 border-b-red-200 rounded-4xl p-2 bg-gray-100 "
+          className="w-[350px] sm:w-[350px] md:w-[200px] border-3 border-t-red-300 border-l-amber-300 border-r-gray-300 border-b-red-200 rounded-4xl p-2 bg-gray-100 "
           src={app.thumbnail}
           alt=""
         />

@@ -64,7 +64,7 @@ const SignIn = () => {
   };
 
   useEffect(() => {
-    document.title = "SignIn";
+    document.title = "AppVerse || LogIn";
   }, []);
   return (
     <div className="flex justify-center min-h-screen items-center m-3">

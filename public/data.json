@@ -57,6 +57,25 @@
         }
       ]
     },
+    {
+      "id": "prod004",
+      "name": "TimeSaver",
+      "developer": "QuickApps Ltd.",
+      "thumbnail": "https://i.ibb.co.com/mFcrHL4V/images-q-tbn-ANd9-Gc-SA5-BRg-ZY4-Zy-Fu-Too-JSOE55-DX3y48qe-P4-CLYB0kefh0b-LGE-Npd-J0-COe-QOp1yk5t0y3.png",
+      "banner": "https://i.ibb.co.com/Xf81hDFt/part-user-interface-circular-clock-600nw-736588096.jpg",
+      "downloads": 980000,
+      "category": "Productivity",
+      "rating": 4,
+      "description": "TimeSaver helps you break tasks into time blocks and stay focused using Pomodoro and calendar integration. Perfect for work-from-home professionals.",
+      "features": ["Pomodoro timer", "Time block planning", "Calendar sync"],
+      "reviews": [
+        {
+          "user": "remoteworker",
+          "rating": 4,
+          "comment": "Love the time blocking feature!"
+        }
+      ]
+    },
   
     
     {
@@ -116,7 +135,26 @@
       }
     ]
     },
-  
+    {
+      "id": "health005",
+      "name": "DietBuddy",
+      "developer": "NutriTrack Labs",
+      "thumbnail": "https://i.ibb.co.com/Lhd1HTR5/360-F-50259016-7-IJd9-Spa-GRn-Xc-O1-Jk-Bo0-ZWU7j8wvy-Jrw.jpg",
+      "banner": "https://i.ibb.co.com/WvdFd3pq/canva-green-and-beige-illustrative-healthy-food-presentation-zw-Qi-REqx07c.jpg",
+      "downloads": 1750000,
+      "category": "Health",
+      "rating": 4,
+      "description": "DietBuddy helps you stay on track with your health goals by offering personalized meal plans, calorie tracking, and balanced diet suggestions tailored to your body type and preferences.",
+      "features": ["Personalized meal plans", "Calorie & macro tracking", "Diet reminders"],
+      "reviews": [
+        {
+          "user": "healthy_jane",
+          "rating": 5,
+          "comment": "This app changed my eating habits completely. Love the guidance!"
+        }
+      ]
+    },
+    
      
     {
       "id": "edu001",
@@ -176,6 +214,25 @@
     ]
     },
     {
+      "id": "edu004",
+      "name": "SciLab",
+      "developer": "NextGen Edu",
+      "thumbnail": "https://i.ibb.co.com/vx1Dk3Hr/chemistry-design-concepts-decorative-flat-icons-set-lab-test-research-equipment-isolated-vector-illu.jpg",
+      "banner": "https://i.ibb.co.com/xK6dmCXg/science-lab-banner-study-experiments-science-lab-banner-study-chemistry-experiments-kids-vector-land.jpg",
+      "downloads": 1100000,
+      "category": "Education",
+      "rating": 4,
+      "description": "SciLab makes science experiments come alive with simulations, interactive lessons, and quizzes. Ideal for school students and curious minds.",
+      "features": ["Interactive experiments", "Simulations", "Quizzes"],
+      "reviews": [
+        {
+          "user": "sciencegeek",
+          "rating": 5,
+          "comment": "Perfect for visual learners!"
+        }
+      ]
+    },
+    {
       "id": "pop001",
     "name": "FitFuel",
     "developer": "NutriCore",
@@ -229,6 +286,30 @@
           "user": "globetrotter88",
           "rating": 5,
           "comment": "My go-to app for any travel planning!"
+        }
+      ]
+    },{
+      "id": "pop006",
+      "name": "QuickCart",
+      "developer": "MegaMart Ltd.",
+      "thumbnail": "https://i.ibb.co.com/d3SzBj3/images-q-tbn-ANd9-Gc-RJVSAk-CH3-BB1-Lf73-M12eg-O8-W2-TQQjkl-RJHgz-TBpm-KSpppm-NBpe2j-k8t6-Dd-Dra-Dx.png",
+      "banner": "https://i.ibb.co.com/RpsH7Ys8/online-shopping-on-phone-buy-sell-business-digital-web-banner-application-money-advertising-payment.jpg",
+      "downloads": 7000000,
+      "category": "Popular",
+      "rating": 3,
+      "description": "ShopVerse is your go-to shopping destination for everything — from mobiles and fashion to groceries and home appliances. Fast delivery, top deals, and secure checkout, all in one app.",
+      "features": [
+        "All-in-one shopping platform",
+        "Daily deals & flash sales",
+        "Secure payments",
+        "Order tracking",
+        "Wide category filter"
+      ],
+      "reviews": [
+        {
+          "user": "dealhunter007",
+          "rating": 5,
+          "comment": "Best app for shopping! Ordered clothes, blender, and rice — all from one place."
         }
       ]
     }

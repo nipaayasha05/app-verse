@@ -7,7 +7,7 @@ const Category = () => {
   const data = useLoaderData();
   console.log(data);
   useEffect(() => {
-    document.title = "About";
+    document.title = "AppVerse || All Categories";
   }, []);
   const { user } = useContext(valueContext);
   // console.log(user);

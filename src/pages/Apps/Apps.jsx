@@ -36,34 +36,34 @@ const Apps = () => {
   }, [data]);
 
   useEffect(() => {
-    document.title = "Home";
+    document.title = "APPVerse || Home";
   }, []);
 
   return (
     <div className="container mx-auto space-y-8 py-10">
       <Slider></Slider>
-      <h3 className="text-2xl  font-bold px-3 ">Top Charts</h3>
+      <h3 className="text-2xl  font-bold px-3 ">Trending Apps</h3>
       <div className="flex gap-5 ">
         {category.map((app) => (
           <Rating app={app} key={app.id}></Rating>
         ))}
       </div>
 
-      <h3 className="text-2xl font-bold px-3">Education</h3>
+      <h3 className="text-2xl font-bold px-3">Educational Apps</h3>
       <div className="flex gap-5  ">
         {categoryE.map((app) => (
           <Education app={app} key={app.id}></Education>
         ))}
       </div>
 
-      <h3 className="text-2xl font-bold px-3">Productivity</h3>
+      <h3 className="text-2xl font-bold px-3">Productivity Apps</h3>
       <div className="flex gap-5  ">
         {categoryP.map((app) => (
           <Productivity app={app} key={app.id}></Productivity>
         ))}
       </div>
 
-      <h3 className="text-2xl font-bold px-3">Health</h3>
+      <h3 className="text-2xl font-bold px-3">Healthcare Apps</h3>
       <div className="flex gap-5  ">
         {categoryH.map((app) => (
           <Health app={app} key={app.id}></Health>
